@@ -13,7 +13,7 @@ pypdf
 pymupdf
 unstructured
 pytube
-sentence_transformers
+sentence-transformers  
 huggingface_hub
 pandas
 numpy
@@ -22,4 +22,5 @@ mysql-connector-python
 numexpr
 python-dotenv
 ipykernel
+
 pydantic
