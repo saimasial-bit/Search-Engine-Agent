@@ -1,26 +1,47 @@
-langchain
-langchain-community
+
+streamlit
+
+# LangChain core + integrations
+langchain>=0.2.0
+langchain-community>=0.2.0
 langchain-huggingface
 langchain-groq
 langchain-text-splitters
-streamlit
+
+# Search / data tools
 duckduckgo-search
 arxiv
 wikipedia
-bs4
+beautifulsoup4
 validators
+
+# PDF / text parsing
 pypdf
 pymupdf
 unstructured
+
+# Video
 pytube
-sentence-transformers  
+
+# ML / embeddings
+sentence-transformers
 huggingface_hub
+
+# Data
 pandas
 numpy
+
+# Database
 SQLAlchemy
 mysql-connector-python
 numexpr
+
+# Environment
 python-dotenv
+
+# Dev
 ipykernel
 
-pydantic
+# Force correct Pydantic version
+pydantic>=2.0,<3.0
+
