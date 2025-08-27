@@ -1,0 +1,24 @@
+# Environment variables
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+engine/
+.venv/
+venv/
+env/
+
+# Streamlit config
+.streamlit/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
